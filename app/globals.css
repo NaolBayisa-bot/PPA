@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+:root {
+  --slate-black: #0b0f19;
+  --deep-slate: #1e293b;
+  --cyber-blue: #2563eb;
+  --trade-brass: #d97706;
+  --foreground: #f1f5f9;
+  --muted: #94a3b8;
+}
+
+@theme inline {
+  --color-slate-black: var(--slate-black);
+  --color-deep-slate: var(--deep-slate);
+  --color-cyber-blue: var(--cyber-blue);
+  --color-trade-brass: var(--trade-brass);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --font-sans: var(--font-inter);
+  --font-mono: var(--font-jetbrains-mono);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--slate-black);
+  color: var(--foreground);
+  font-family: var(--font-inter), system-ui, sans-serif;
+}
+
+@keyframes pulse-subtle {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.75;
+  }
+}
+
+.animate-pulse-subtle {
+  animation: pulse-subtle 2s ease-in-out infinite;
+}
