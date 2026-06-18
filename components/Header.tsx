@@ -34,7 +34,7 @@ export default function Header() {
 
         <div className="hidden md:block">
           <a
-            href="#footer"
+            href="#contact"
             className="rounded-lg bg-cyber-blue px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-cyber-blue/90"
           >
             Contact
@@ -79,7 +79,7 @@ export default function Header() {
             ))}
             <li>
               <a
-                href="#footer"
+                href="#contact"
                 className="inline-block rounded-lg bg-cyber-blue px-4 py-2 text-sm font-medium text-white"
                 onClick={() => setMenuOpen(false)}
               >

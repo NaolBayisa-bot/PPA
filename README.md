@@ -25,6 +25,23 @@ npm run build
 npm start
 ```
 
+## Contact Email Backend
+
+The contact form posts to `/api/contact` and sends mail through SMTP.
+
+Set these environment variables before running the app:
+
+```bash
+SMTP_HOST=smtp.gmail.com
+SMTP_PORT=465
+SMTP_USER=naolbayisa534@gmail.com
+SMTP_PASS=your_app_password
+SMTP_FROM_EMAIL=naolbayisa534@gmail.com
+CONTACT_TO_EMAIL=naolbayisa534@gmail.com
+```
+
+For Gmail, use an app password rather than your normal login password.
+
 ## Security
 
 Security headers are configured in `next.config.ts`. Run dependency audit:

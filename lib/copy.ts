@@ -59,11 +59,12 @@ export const navLinks = [
   { label: "Trade Desk", href: "#trade-desk" },
   { label: "Projects", href: "#projects" },
   { label: "Security", href: "#security" },
+  { label: "Contact", href: "#contact" },
 ];
 
 export const footerCopy = {
   name: "Naol Bayisa",
   tagline: "Engineering secure systems for global operations.",
-  email: "naol.bayisa@example.com",
+  email: "naolbayisa534@gmail.com",
   year: new Date().getFullYear(),
 };
