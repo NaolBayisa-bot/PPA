@@ -29,9 +29,9 @@ body {
   isolation: isolate;
   overflow-x: hidden;
   background:
-    radial-gradient(circle at 18% 12%, rgb(37 99 235 / 0.14), transparent 28rem),
-    radial-gradient(circle at 82% 30%, rgb(217 119 6 / 0.08), transparent 30rem),
-    linear-gradient(180deg, var(--slate-black), #070a12 48%, var(--slate-black));
+    radial-gradient(circle at 18% 12%, rgb(37 99 235 / 0.12), transparent 24rem),
+    radial-gradient(circle at 82% 30%, rgb(16 185 129 / 0.08), transparent 28rem),
+    linear-gradient(180deg, #050814, var(--slate-black) 45%, #060911);
   color: var(--foreground);
   font-family: var(--font-inter), system-ui, sans-serif;
 }
@@ -46,37 +46,27 @@ body::after {
 }
 
 body::before {
-  animation: tech-mesh-drift 22s linear infinite;
+  animation: code-fall 16s linear infinite;
   background-image:
-    linear-gradient(115deg, transparent 0 47%, rgb(37 99 235 / 0.16) 48%, transparent 49% 100%),
-    linear-gradient(65deg, transparent 0 46%, rgb(217 119 6 / 0.1) 47%, transparent 48% 100%),
-    linear-gradient(rgb(148 163 184 / 0.055) 1px, transparent 1px),
-    linear-gradient(90deg, rgb(148 163 184 / 0.045) 1px, transparent 1px);
-  background-position:
-    0 0,
-    0 0,
-    0 0,
-    0 0;
-  background-size:
-    36rem 36rem,
-    42rem 42rem,
-    4rem 4rem,
-    4rem 4rem;
-  opacity: 0.75;
-  mask-image: linear-gradient(180deg, black 0%, black 72%, transparent 100%);
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='720' viewBox='0 0 220 720'%3E%3Cg fill='%2310b981' fill-opacity='0.18' font-family='monospace' font-size='18'%3E%3Ctext x='20' y='28'%3E0101%3C/text%3E%3Ctext x='20' y='68'%3Ecode%3C/text%3E%3Ctext x='20' y='108'%3E1100%3C/text%3E%3Ctext x='20' y='148'%3Esync%3C/text%3E%3Ctext x='20' y='188'%3E0011%3C/text%3E%3Ctext x='20' y='228'%3Eroute%3C/text%3E%3Ctext x='20' y='268'%3E0100%3C/text%3E%3Ctext x='20' y='308'%3Esend%3C/text%3E%3Ctext x='20' y='348'%3E1011%3C/text%3E%3Ctext x='20' y='388'%3Esafe%3C/text%3E%3Ctext x='20' y='428'%3E0110%3C/text%3E%3Ctext x='20' y='468'%3Epush%3C/text%3E%3Ctext x='20' y='508'%3E1001%3C/text%3E%3Ctext x='20' y='548'%3Edeploy%3C/text%3E%3Ctext x='20' y='588'%3E0010%3C/text%3E%3Ctext x='20' y='628'%3Ebuild%3C/text%3E%3Ctext x='20' y='668'%3E1110%3C/text%3E%3Ctext x='20' y='708'%3Eflow%3C/text%3E%3C/g%3E%3Cg fill='%232563eb' fill-opacity='0.12' font-family='monospace' font-size='16'%3E%3Ctext x='120' y='38'%3E%3Capi%3E%3C/text%3E%3Ctext x='120' y='84'%3Econst%3C/text%3E%3Ctext x='120' y='130'%3Eif(ok)%3C/text%3E%3Ctext x='120' y='176'%3Ereturn%3C/text%3E%3Ctext x='120' y='222'%3Esignal%3C/text%3E%3Ctext x='120' y='268'%3Ecache%3C/text%3E%3Ctext x='120' y='314'%3Easync%3C/text%3E%3Ctext x='120' y='360'%3Eroute%3C/text%3E%3Ctext x='120' y='406'%3Esend%3C/text%3E%3Ctext x='120' y='452'%3Ebytes%3C/text%3E%3Ctext x='120' y='498'%3Ejson%3C/text%3E%3Ctext x='120' y='544'%3Etype%3C/text%3E%3Ctext x='120' y='590'%3Eauth%3C/text%3E%3Ctext x='120' y='636'%3Enode%3C/text%3E%3Ctext x='120' y='682'%3Email%3C/text%3E%3Ctext x='120' y='728'%3Epost%3C/text%3E%3C/g%3E%3C/svg%3E");
+  background-position: 0 0;
+  background-repeat: repeat;
+  background-size: 220px 720px;
+  opacity: 0.58;
+  mask-image: linear-gradient(180deg, black 0%, black 70%, transparent 100%);
 }
 
 body::after {
-  animation: data-scan 9s ease-in-out infinite;
+  animation: scan-pass 8s ease-in-out infinite;
   background:
     linear-gradient(
       180deg,
       transparent,
-      rgb(37 99 235 / 0.08),
-      rgb(16 185 129 / 0.05),
+      rgb(37 99 235 / 0.07),
+      rgb(16 185 129 / 0.06),
       transparent
     );
-  opacity: 0.8;
+  opacity: 0.75;
   transform: translateY(-110%);
 }
 
@@ -90,17 +80,13 @@ body::after {
   }
 }
 
-@keyframes tech-mesh-drift {
+@keyframes code-fall {
   to {
-    background-position:
-      36rem 18rem,
-      -42rem 21rem,
-      4rem 4rem,
-      4rem 4rem;
+    background-position: 0 720px;
   }
 }
 
-@keyframes data-scan {
+@keyframes scan-pass {
   0%,
   18% {
     transform: translateY(-110%);
